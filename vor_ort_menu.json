@@ -1,0 +1,35 @@
+{
+  "restaurant": "Vor Ort Martinsried",
+  "items": [
+    {
+      "name": "Montag: Kartoffel-Gnocci",
+      "description": "Mit Sauce Arrabiata und Parmesan",
+      "price": 8.6,
+      "category": "Businesskarte"
+    },
+    {
+      "name": "Dienstag: Broccoli-Blumenkohlröschen",
+      "description": "Mit Kartoffeln in leichter Meerrettich-Weißweinsauce",
+      "price": 8.6,
+      "category": "Businesskarte"
+    },
+    {
+      "name": "Mittwoch: Pilzgratin",
+      "description": "Mit Champignons, frischer Petersilie und Reis, gratiniert mit Mozzarella, serviert mit Weißweinsauce",
+      "price": 8.6,
+      "category": "Businesskarte"
+    },
+    {
+      "name": "Donnerstag: Käsespätzle",
+      "description": "Mit Röstzwiebeln und Bergkäse",
+      "price": 8.6,
+      "category": "Businesskarte"
+    },
+    {
+      "name": "Freitag: Spanische Bauerntortilla",
+      "description": "Mit Kartoffeln, Lauch, Mais, Tomaten und Karotten, gebacken mit Käse und Eierguss, serviert mit Tomatensalsa",
+      "price": 8.6,
+      "category": "Businesskarte"
+    }
+  ]
+}

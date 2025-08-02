@@ -1,0 +1,1470 @@
+{
+  "lunch": [
+    {
+      "name": "Pho Bo",
+      "description": "kräftige Reisbandnudelsuppe mit Rindfleisch, Koriander, Kardamom, Sternanis, Zimt und Ingwer",
+      "price": 9.00,
+      "category": "Lunch"
+    },
+    {
+      "name": "Pho Ga",
+      "description": "kräftige Reisbandnudelsuppe mit Hühnerfleisch, Koriander, Kardamom, Sternanis, Zimt und Ingwer, dazu Reis",
+      "price": 8.40,
+      "category": "Lunch"
+    },
+    {
+      "name": "Ga Curry",
+      "description": "mit Hühnerfleisch, rotem Curry, Kokosmilch, Gemüse und Basilikum, dazu Reis",
+      "price": 8.40,
+      "category": "Lunch"
+    },
+    {
+      "name": "Ga Xa Ot",
+      "description": "scharf - mit Hühnerfleisch, Zitronengras und Gemüse, dazu Reis",
+      "price": 8.40,
+      "category": "Lunch"
+    },
+    {
+      "name": "Ga xao Nam",
+      "description": "mit Hühnerfleisch, verschiedenen Pilzsorten, Gemüse und Koriander, dazu Reis",
+      "price": 8.40,
+      "category": "Lunch"
+    },
+    {
+      "name": "Ga Xao Dua",
+      "description": "mit Hühnerfleisch, Ananas, Gemüse und Austernsauce",
+      "price": 7.90,
+      "category": "Lunch"
+    },
+    {
+      "name": "Bo Curry",
+      "description": "mit Rindfleisch, rotem Curry, Kokosmilch, Gemüse und Basilikum, dazu Reis",
+      "price": 9.00,
+      "category": "Lunch"
+    },
+    {
+      "name": "Bo Xa Ot",
+      "description": "scharf - mit Rindfleisch, Zitronengras und Gemüse",
+      "price": 9.00,
+      "category": "Lunch"
+    },
+    {
+      "name": "Bo xao Nam",
+      "description": "mit Rindfleisch, verschiedenen Pilzsorten, Gemüse und Koriander, dazu Reis",
+      "price": 9.00,
+      "category": "Lunch"
+    },
+    {
+      "name": "Bo Xao Dua",
+      "description": "mit Rindfleisch, Ananas, Gemüse und Austernsauce, dazu Reis",
+      "price": 9.00,
+      "category": "Lunch"
+    },
+    {
+      "name": "Vit Curry",
+      "description": "mit knuspriger Ente, rotem Curry, Kokosmilch, Gemüse und Basilikum, dazu Reis",
+      "price": 9.80,
+      "category": "Lunch"
+    },
+    {
+      "name": "Vit Xao Rau",
+      "description": "mit knuspriger Ente, Gemüse und Austernsauce, dazu Reis",
+      "price": 9.80,
+      "category": "Lunch"
+    },
+    {
+      "name": "Vit Sot Dau Phong",
+      "description": "mit knuspriger Ente, Gemüse und Erdnusssauce, dazu Reis",
+      "price": 9.80,
+      "category": "Lunch"
+    },
+    {
+      "name": "Vit Chua Ngot",
+      "description": "mit knuspriger Ente, Ananas, Gemüse und Süß-Sauer-Sauce, dazu Reis",
+      "price": 9.80,
+      "category": "Lunch"
+    },
+    {
+      "name": "Tofu Curry",
+      "description": "vegetarisch - mit gebratenem Tofu, rotem Curry, Kokosmilch, Gemüse und Basilikum, dazu Reis",
+      "price": 8.00,
+      "category": "Lunch"
+    },
+    {
+      "name": "Tofu Xao Rau",
+      "description": "vegetarisch - mit gebratenem Tofu, Gemüse und Austernsauce, dazu Reis",
+      "price": 8.00,
+      "category": "Lunch"
+    },
+    {
+      "name": "Com Rang Tofu",
+      "description": "vegetarisch - Tofu mit Eierreis und verschiedenem Gemüse, dazu Reis",
+      "price": 8.00,
+      "category": "Lunch"
+    },
+    {
+      "name": "Com Rang Hühnchen",
+      "description": "Hühnerfleisch mit Eierreis und verschiedenem Gemüse, dazu Reis",
+      "price": 8.40,
+      "category": "Lunch"
+    },
+    {
+      "name": "Com Rang Ente",
+      "description": "knusprige Ente mit Eierreis und verschiedenem Gemüse, dazu Reis",
+      "price": 9.80,
+      "category": "Lunch"
+    },
+    {
+      "name": "My Xao Tofu",
+      "description": "vegetarisch - Tofu mit gebratenen Eiernudeln und Gemüse, dazu Reis",
+      "price": 8.00,
+      "category": "Lunch"
+    },
+    {
+      "name": "My Xao Hühnchen",
+      "description": "Hühnerfleisch mit gebratenen Eiernudeln und Gemüse, dazu Reis",
+      "price": 8.40,
+      "category": "Lunch"
+    },
+    {
+      "name": "My Xao Ente",
+      "description": "knusprige Ente mit gebratenen Eiernudeln und Gemüse, dazu Reis",
+      "price": 9.80,
+      "category": "Lunch"
+    },
+    {
+      "name": "Ga Gion Curry",
+      "description": "knusprige Hähnchenkeule mit rotem Curry, Kokosmilch, Gemüse und Basilikum, dazu Reis",
+      "price": 8.80,
+      "category": "Lunch"
+    },
+    {
+      "name": "Ga Gion Xao Rau",
+      "description": "knusprige Hähnchenkeule mit Gemüse und Austernsauce, dazu Reis",
+      "price": 8.80,
+      "category": "Lunch"
+    },
+    {
+      "name": "Ga Gion Sot Dau Phong",
+      "description": "knusprige Hähnchenkeule mit Gemüse und Erdnusssauce, dazu Reis",
+      "price": 8.80,
+      "category": "Lunch"
+    },
+    {
+      "name": "Ga Gion Chua Ngot",
+      "description": "knusprige Hähnchenkeule mit Ananas, Gemüse und Süß-Sauer-Sauce, dazu Reis",
+      "price": 8.80,
+      "category": "Lunch"
+    },
+    {
+      "name": "Bun Tron Tofu",
+      "description": "vegetarisch - Tofu mit Reisnudeln, Salat, frischen Kräutern, Gurken, Sojasprossen, Erdnüssen und Nuoc Mam-Sauce",
+      "price": 8.40,
+      "category": "Lunch"
+    },
+    {
+      "name": "Bun Tron Hühnchen",
+      "description": "Hühnerfleisch mit Reisnudeln, Salat, frischen Kräutern, Gurken, Sojasprossen, Erdnüssen und Nuoc Mam-Sauce",
+      "price": 9.40,
+      "category": "Lunch"
+    },
+    {
+      "name": "Bun Tron Ente",
+      "description": "knusprige Ente mit Reisnudeln, Salat, frischen Kräutern, Gurken, Sojasprossen, Erdnüssen und Nuoc Mam-Sauce",
+      "price": 10.40,
+      "category": "Lunch"
+    }
+  ],
+  "general": [
+    {
+      "name": "Pho Ha Noi Rind",
+      "description": "Hanoi Suppe mit Reisbandnudeln, Sternanis, Kardamon, Zimt, Ingwer und Koriander",
+      "sizes": ["small", "large"],
+      "price": [6.9, 13.9],
+      "category": "Suppen"
+    },
+    {
+      "name": "Pho Ha Noi Hühnchen",
+      "description": "Hanoi Suppe mit Reisbandnudeln, Sternanis, Kardamon, Zimt, Ingwer und Koriander",
+      "sizes": ["small", "large"],
+      "price": [6.5, 13.1],
+      "category": "Suppen"
+    },
+    {
+      "name": "Bun Bo Hue",
+      "description": "Hue Suppe mit Rindfleisch, Reisnudeln, Zitronengras und Basilikum",
+      "sizes": ["small", "large"],
+      "price": [6.9, 13.5],
+      "category": "Suppen"
+    },
+    {
+      "name": "Sup My Viet Nam Bo",
+      "description": "Eiernudelsuppe mit Pak Choi, frischen Frühlingszwiebeln, Koriander und Rindfleisch",
+      "sizes": ["large"],
+      "price": [13.99],
+      "category": "Suppen"
+    },
+    {
+      "name": "Sup My Viet Nam Ga",
+      "description": "Eiernudelsuppe mit Pak Choi, frischen Frühlingszwiebeln, Koriander und Hühnerfleisch",
+      "sizes": ["large"],
+      "price": [13.2],
+      "category": "Suppen"
+    },
+    {
+      "name": "Sup My Viet Nam Vit",
+      "description": "Eiernudelsuppe mit Pak Choi, frischen Frühlingszwiebeln, Koriander und Entenfleisch",
+      "sizes": ["large"],
+      "price": [15.9],
+      "category": "Suppen"
+    },
+    {
+      "name": "Mien Ga",
+      "description": "Hühnersuppe mit Glasnudeln und Koriander",
+      "price": 5.7,
+      "category": "Suppen"
+    },
+    {
+      "name": "Canh Chua Tom",
+      "description": "Saure Suppe mit Crevetten und Gemüse",
+      "price": 5.99,
+      "category": "Suppen"
+    },
+    {
+      "name": "Canh Dau Phu",
+      "description": "Vegetarische Suppe mit Tofu, Koriander und Gemüse",
+      "price": 4.9,
+      "category": "Suppen"
+    },
+    {
+      "name": "Wan-Tan-Suppe",
+      "description": "Hühnerfleisch in Teigtaschen und Gemüse",
+      "price": 4.99,
+      "category": "Suppen"
+    },
+    {
+      "name": "Miso Suppe",
+      "description": "Mit Tofu, Sesam, Seetang und Lauch",
+      "price": 4.99,
+      "category": "Suppen"
+    },
+    {
+      "name": "Tom Yam Gung",
+      "description": "Garnelen mit Zitronengras und Pilzen",
+      "price": 5.9,
+      "category": "Suppen"
+    },
+    {
+      "name": "Tom Yam Gai",
+      "description": "Hühnerfleisch mit Zitronengras und Pilzen",
+      "price": 5.5,
+      "category": "Suppen"
+    },
+    {
+      "name": "Tom Kha Gai",
+      "description": "Hühnerfleisch mit Kokosnussmilch und Pilzen",
+      "price": 5.9,
+      "category": "Suppen"
+    },
+    {
+      "name": "Peking Suppe",
+      "description": "Traditionelle chinesische Suppe",
+      "price": 4.9,
+      "category": "Suppen"
+    },
+    {
+      "name": "Ga Gung",
+      "description": "Gebratenes Hühnerfleisch mit Gemüse, Ingwer, Basilikum und Austern-Sauce, dazu Reis",
+      "price": 12.9,
+      "category": "Vorspeisen"
+    },
+    {
+      "name": "Ga Curry Hühnerfilet",
+      "description": "Zartes Hühnerfilet mit Curry, Basilikum, Kokosmilch und knackigem Gemüse, dazu Reis",
+      "price": 12.9,
+      "category": "Vorspeisen"
+    },
+    {
+      "name": "Ga Curry Hühnerkeule",
+      "description": "Knusprige Hühnerkeule mit Curry, Basilikum, Kokosmilch und knackigem Gemüse, dazu Reis",
+      "price": 13.5,
+      "category": "Vorspeisen"
+    },
+    {
+      "name": "Ga Xa Ot",
+      "description": "Gebratenes Hühnerfleisch mit Zitronengras, Paprika, Zwiebeln, Peperoni und Basilikum, dazu Reis",
+      "price": 12.9,
+      "category": "Vorspeisen"
+    },
+    {
+      "name": "Ga Xao Rau Hühnerfilet",
+      "description": "Zartes Hühnerfilet mit gebratenem Gemüse und Austern-Sauce, dazu Reis",
+      "price": 12.9,
+      "category": "Vorspeisen"
+    },
+    {
+      "name": "Ga Xao Rau Hühnerkeule",
+      "description": "Knusprige Hühnerkeule mit gebratenem Gemüse und Austern-Sauce, dazu Reis",
+      "price": 13.9,
+      "category": "Vorspeisen"
+    },
+    {
+      "name": "Ga Xao Nam",
+      "description": "Gebratenes Hühnerfleisch mit verschiedenen Pilzsorten, Koriander und Gemüse",
+      "price": 12.9,
+      "category": "Vorspeisen"
+    },
+    {
+      "name": "Ga Sot Xoai Hühnerfilet",
+      "description": "Zartes Hühnerfilet mit gebratenem Gemüse, Curry und Mango-Sauce, dazu Reis",
+      "price": 12.9,
+      "category": "Vorspeisen"
+    },
+    {
+      "name": "Ga Sot Xoai Hühnerkeule",
+      "description": "Knusprige Hühnerkeule mit gebratenem Gemüse, Curry und Mango-Sauce, dazu Reis",
+      "price": 13.9,
+      "category": "Vorspeisen"
+    },
+    {
+      "name": "Ga Sot Dau Phong",
+      "description": "Gebratenes Gemüse in Curry- und Erdnuss-Sauce mit zartem Hühnerfilet, dazu Reis",
+      "price": 12.9,
+      "category": "Vorspeisen"
+    },
+    {
+      "name": "Ga Sot Dau Phong mit Hühnerkeule",
+      "description": "Gebratenes Gemüse in Curry- und Erdnuss-Sauce mit knuspriger Hühnerkeule, dazu Reis",
+      "price": 13.5,
+      "category": "Vorspeisen"
+    },
+    {
+      "name": "Ha Chua Ngor",
+      "description": "Knusprige Hühnerkeule mit Ananas, Gemüse und süß-saurer Sauce, dazu Reis",
+      "price": 13.9,
+      "category": "Vorspeisen"
+    },
+    {
+      "name": "Goi Bo Salat",
+      "description": "Rindfleischsalat mit roten Zwiebeln, Sojasprossen, Gurken und frischen Kräutern.",
+      "price": 8.99,
+      "category": "Salate"
+    },
+    {
+      "name": "Goi Ga Salat",
+      "description": "Gebratenes Hühnerfleisch mit Zitronengras, roten Zwiebeln, Erdnüssen und Limetten.",
+      "price": 8.9,
+      "category": "Salate"
+    },
+    {
+      "name": "Goi Xoai Garnelen-Salat",
+      "description": "Garnelen mit Mango, Karotten, roten Zwiebeln, Lotus, frischen Kräutern und Erdnüssen.",
+      "price": 9.5,
+      "category": "Salate"
+    },
+    {
+      "name": "Goi Xoai Enten-Salat",
+      "description": "Entenbruststreifen mit Mango, Karotten, roten Zwiebeln, Lotus, frischen Kräutern und Erdnüssen.",
+      "price": 9.5,
+      "category": "Salate"
+    },
+    {
+      "name": "Tom Mien Salat",
+      "description": "Glasnudeln-Salat mit Garnelen, roten Zwiebeln, Sellerie, Sojasprossen, Erdnüssen und Gurken, dazu Krabbenchips.",
+      "price": 9.5,
+      "category": "Salate"
+    },
+    {
+      "name": "Hoorenso Homaai Salat",
+      "description": "Spinat mit Sesam-Sauce.",
+      "price": 5.5,
+      "category": "Salate"
+    },
+    {
+      "name": "Kaiso Salat",
+      "description": "Seetang Salat.",
+      "price": 5.7,
+      "category": "Salate"
+    },
+    {
+      "name": "Goi Muc Salat",
+      "description": "Tintenfisch-Salat mit Zitronen, Erdnüssen und Limetten.",
+      "price": 8.9,
+      "category": "Salate"
+    },
+    {
+      "name": "Tofu Bun Tron",
+      "description": "Tofu mit Reisnudeln, Salat, frischen Kräutern, Gurken, Sojasprossen, Erdnüssen und Nuoc Mam-Sauce",
+      "price": 12.1,
+      "category": "Tofu"
+    },
+    {
+      "name": "Tofu Pho Xao",
+      "description": "Tofu mit gebratenen Reisnudeln und Gemüse",
+      "price": 13.99,
+      "category": "Tofu"
+    },
+    {
+      "name": "Tofu Com Rang",
+      "description": "Tofu mit gebratenem Eierreis und verschiedenem Gemüse",
+      "price": 11.99,
+      "category": "Tofu"
+    },
+    {
+      "name": "Tofu Mi Xao",
+      "description": "Tofu mit gebratenen Eiernudeln und verschiedenem Gemüse",
+      "price": 11.9,
+      "category": "Tofu"
+    },
+    {
+      "name": "Garnelen Bun Tron",
+      "description": "Garnelen mit Reisnudeln, Salat, frischen Kräutern, Gurken, Sojasprossen, Erdnüssen und Nuoc Mam-Sauce",
+      "price": 17.1,
+      "category": "Garnelen"
+    },
+    {
+      "name": "Garnelen Pho Xao",
+      "description": "Garnelen mit gebratenen Reisnudeln und Gemüse",
+      "price": 18.99,
+      "category": "Garnelen"
+    },
+    {
+      "name": "Garnelen Com Rang",
+      "description": "Garnelen mit gebratenem Eierreis und verschiedenem Gemüse",
+      "price": 16.99,
+      "category": "Garnelen"
+    },
+    {
+      "name": "Garnelen Mi Xao",
+      "description": "Garnelen mit gebratenen Eiernudeln und verschiedenem Gemüse",
+      "price": 16.9,
+      "category": "Garnelen"
+    },
+    {
+      "name": "Garnelen Mien Xao",
+      "description": "Garnelen mit gebratenen Glasnudeln und verschiedenem Gemüse",
+      "price": 17.99,
+      "category": "Garnelen"
+    },
+    {
+      "name": "Rindfleisch Bun Tron",
+      "description": "Rindfleisch mit Reisnudeln, Salat, frischen Kräutern, Gurken, Sojasprossen, Erdnüssen und Nuoc Mam-Sauce",
+      "price": 13.1,
+      "category": "Rind"
+    },
+    {
+      "name": "Rindfleisch Pho Xao",
+      "description": "Rindfleisch mit gebratenen Reisnudeln und Gemüse",
+      "price": 15.99,
+      "category": "Rind"
+    },
+    {
+      "name": "Rindfleisch Com Rang",
+      "description": "Rindfleisch mit gebratenem Eierreis und verschiedenem Gemüse",
+      "price": 12.99,
+      "category": "Rind"
+    },
+    {
+      "name": "Rindfleisch Mi Xao",
+      "description": "Rindfleisch mit gebratenen Eiernudeln und verschiedenem Gemüse",
+      "price": 12.9,
+      "category": "Rind"
+    },
+    {
+      "name": "Hühnerfleisch Bun Tron",
+      "description": "Hühnerfleisch mit Reisnudeln, Salat, frischen Kräutern, Gurken, Sojasprossen, Erdnüssen und Nuoc Mam-Sauce",
+      "price": 12.1,
+      "category": "Huhn"
+    },
+    {
+      "name": "Hühnerfleisch Pho Xao",
+      "description": "Hühnerfleisch mit gebratenen Reisnudeln und Gemüse",
+      "price": 14.99,
+      "category": "Huhn"
+    },
+    {
+      "name": "Hühnerfleisch Com Rang",
+      "description": "Hühnerfleisch mit gebratenem Eierreis und verschiedenem Gemüse",
+      "price": 11.99,
+      "category": "Huhn"
+    },
+    {
+      "name": "Hühnerfleisch Mi Xao",
+      "description": "Hühnerfleisch mit gebratenen Eiernudeln und verschiedenem Gemüse",
+      "price": 11.9,
+      "category": "Huhn"
+    },
+    {
+      "name": "Hühnerfleisch Mien Xao",
+      "description": "Hühnerfleisch mit gebratenen Glasnudeln und verschiedenem Gemüse",
+      "price": 13.99,
+      "category": "Huhn"
+    },
+    {
+      "name": "Ente Bun Tron",
+      "description": "Entenfleisch mit Reisnudeln, Salat, frischen Kräutern, Gurken, Sojasprossen, Erdnüssen und Nuoc Mam-Sauce",
+      "price": 14.1,
+      "category": "Ente"
+    },
+    {
+      "name": "Ente Pho Xao",
+      "description": "Entenfleisch mit gebratenen Reisnudeln und Gemüse",
+      "price": 17.99,
+      "category": "Ente"
+    },
+    {
+      "name": "Ente Com Rang",
+      "description": "Entenfleisch mit gebratenem Eierreis und verschiedenem Gemüse",
+      "price": 14.99,
+      "category": "Ente"
+    },
+    {
+      "name": "Ente Mi Xao",
+      "description": "Entenfleisch mit gebratenen Eiernudeln und verschiedenem Gemüse",
+      "price": 14.9,
+      "category": "Ente"
+    },
+    {
+      "name": "Frühlingsrollen Bun Tron",
+      "description": "Frühlingsrollen mit Reisnudeln, Salat, frischen Kräutern, Gurken, Sojasprossen, Erdnüssen und Nuoc Mam-Sauce",
+      "price": 12.1,
+      "category": "Frühlingsrollen"
+    },
+    {
+      "name": "Ga Gung leicht scharf",
+      "description": "gebratenes Hühnerfleisch mit Gemüse, Ingwer, Basilikum und Austern-Sauce, dazu Reis",
+      "price": 11.9,
+      "category": "Huhn"
+    },
+    {
+      "name": "Ga Curry Hühnerfilet",
+      "description": "zartes Hühnerfilet mit Curry, Basilikum, Kokosmilch und knackigem Gemüse, dazu Reis",
+      "price": 11.9,
+      "category": "Huhn"
+    },
+    {
+      "name": "Ga Curry Hühnerkeule",
+      "description": "knusprige Hühnerkeule mit Curry, Basilikum, Kokosmilch und knachigem Gemüse, dazu Reis",
+      "price": 12.5,
+      "category": "Huhn"
+    },
+    {
+      "name": "Ga Xa Ot scharf",
+      "description": "gebratenes Hühnerfleisch mit Zitronengras, Paprika, Zwiebeln, Peperoni und Basilikum, dazu Reis",
+      "price": 11.9,
+      "category": "Huhn"
+    },
+    {
+      "name": "Ga Xao Rau Hühnerfilet",
+      "description": "zartes Hühnerfilet mit gebratenem Gemüse und Austern-Sauce, dazu Reis",
+      "price": 11.9,
+      "category": "Huhn"
+    },
+    {
+      "name": "Ga Xao Rau Hühnerkeule",
+      "description": "knusprige Hühnerkeule mit gebratenem Gemüse und Austern-Sauce, dazu Reis",
+      "price": 12.99,
+      "category": "Huhn"
+    },
+    {
+      "name": "Ga Xao Nam",
+      "description": "gebratenes Hühnerfleisch mit verschiedenen Pilzsorten, Koriander und Gemüse",
+      "price": 11.9,
+      "category": "Huhn"
+    },
+    {
+      "name": "Ga Sot Xoai Hühnerfilet",
+      "description": "zartes Hühnerfilet mit gebratenem Gemüse, Curry und Mango-Sauce, dazu Reis",
+      "price": 11.9,
+      "category": "Huhn"
+    },
+    {
+      "name": "Ga Sot Xoai Hühnerkeule",
+      "description": "knusprige Hühnerkeule mit gebratenem Gemüse, Curry und Mango-Sauce, dazu Reis",
+      "price": 12.99,
+      "category": "Huhn"
+    },
+    {
+      "name": "Ga Sot Dau Phong",
+      "description": "gebratenes Gemüse in Curry- und Erdnsuss-Sauce mit zartem Hühnerfilet, dazu Reis",
+      "price": 11.99,
+      "category": "Huhn"
+    },
+    {
+      "name": "Ga Sot Dau Phong mit Hühnerkeule",
+      "description": "gebratenes Gemüse in Curry- und Erdnuss-Sauce mit knuspriger Hühnerkeule, dazu Reis",
+      "price": 12.9,
+      "category": "Huhn"
+    },
+    {
+      "name": "Ha Chua Ngor",
+      "description": "knusprige Hühnerkeule mit Ananas, Gemüse und süß-saurer Sauce, dazu Reis",
+      "price": 12.99,
+      "category": "Huhn"
+    },
+    {
+      "name": "Bo Gung leicht scharf",
+      "description": "gebratenes Rindfleisch mit Gemüse, Ingwer, Basilikum und Austern-Sauce, dazu Reis",
+      "price": 12.99,
+      "category": "Rind"
+    },
+    {
+      "name": "Bo Curry",
+      "description": "zartes Rindfleisch mit Curry, Basilikum, Kokosnussmilch und knackigem Gemüse, dazu Reis",
+      "price": 12.99,
+      "category": "Rind"
+    },
+    {
+      "name": "Bo Xa Ot scharf",
+      "description": "gebratenes Rindfleisch mit Zitronengras, Paprika, Peperoni und Basilikum, dazu Reis",
+      "price": 12.99,
+      "category": "Rind"
+    },
+    {
+      "name": "Bo Xao Rau",
+      "description": "gebratenes Rindfleisch mit buntem Gemüse und Austern-Sauce, dazu Reis",
+      "price": 12.99,
+      "category": "Rind"
+    },
+    {
+      "name": "Bo Xao Nam",
+      "description": "gebratenes Rindfleisch mit verschiedenen Pilzen, Koriander und Gemüse, dazu Reis",
+      "price": 12.99,
+      "category": "Rind"
+    },
+    {
+      "name": "Bo Sot Xoai",
+      "description": "gebratenes Rindfleisch mit verschiedenem Gemüse, Cuts und Mango-Sauce, dazu Reis",
+      "price": 12.99,
+      "category": "Rind"
+    },
+    {
+      "name": "Bo Xao Mien",
+      "description": "gebratenes Rindfleisch mit Glasnudeln, verschiedenem Gemüse und Koriander",
+      "price": 14.5,
+      "category": "Rind"
+    },
+    {
+      "name": "Bo Xao Dua",
+      "description": "gebratenes Rindfleisch mit Ananas, Gemüse, Koriander und Austern-Sauce, dazu Reis",
+      "price": 12.99,
+      "category": "Rind"
+    },
+    {
+      "name": "Bo Xit Song leicht scharf",
+      "description": "gebratenes Rindfleisch mit Paprika, Gemüse, Sojasprossen, Sesamöl und Austern-Sauce, dazu Reis",
+      "price": 14.5,
+      "category": "Rind"
+    },
+    {
+      "name": "Vit Gung leicht scharf",
+      "description": "knusprig gebratene Ente mit Gemüse, Ingwer, Basilikum und Austern-Sauce, dazu Reis",
+      "price": 15.5,
+      "category": "Ente"
+    },
+    {
+      "name": "Vit Curry",
+      "description": "knusprige Ente mit Curry, Basilikum, Kokosnussmilch und knackigem Gemüse ,dazu Reis",
+      "price": 15.5,
+      "category": "Ente"
+    },
+    {
+      "name": "Vit Sot Xoai",
+      "description": "knusprige Ente mit verschiedenem Gemüse, Curry und Mango-Sauce, dazu Reis",
+      "price": 15.5,
+      "category": "Ente"
+    },
+    {
+      "name": "Vit Xao Rau",
+      "description": "knusprige Ente mit verschiedenem Gemüse und Austern-Sauce, dazu Reis",
+      "price": 15.5,
+      "category": "Ente"
+    },
+    {
+      "name": "Vit Chua Ngot",
+      "description": "knusprig Ente mit Ananas und Süß-Sauer-Sauce, dazu Reis",
+      "price": 15.5,
+      "category": "Ente"
+    },
+    {
+      "name": "Vit Sot Dau Phong",
+      "description": "knusprige Ente mit verschiedenem Gemüse und Erdnuss-Sauce, dazu Reis",
+      "price": 15.5,
+      "category": "Ente"
+    },
+    {
+      "name": "Tom Curry",
+      "description": "Hummerkrabben mit Curry abgestimmt, Basilikum, Kokosmilch und knackigem Gemüse, dazu Reis",
+      "price": 16.9,
+      "category": "Hummerkrabben"
+    },
+    {
+      "name": "Tom Sot Xoai",
+      "description": "Hummerkrabben mit Curry abgestimmt, knackigem Gemüse und Mango-Sauce, dazu Reis",
+      "price": 16.9,
+      "category": "Hummerkrabben"
+    },
+    {
+      "name": "Tom Xao Chua Ngot",
+      "description": "gebratene Scampi mit Ananas, Gemüse und Süß-Sauer-Sauce, dazu Reis",
+      "price": 16.9,
+      "category": "Scampi"
+    },
+    {
+      "name": "Tom Xao Dac Biet",
+      "description": "Spezial Gericht mit Scampi, 5 Kräutern und Basilikum, dazu Reis (leicht scharf)",
+      "price": 17.9,
+      "category": "Scampi"
+    },
+    {
+      "name": "Bo LA Lot",
+      "description": "gegrilltes Rindfleisch im Duftblatt gerollt mit gedämpften Reisnudeln, Salat und Nuoc Nam-Sauce",
+      "price": 16.5,
+      "category": "Rindfleischgerichte"
+    },
+    {
+      "name": "Bun Cha",
+      "description": "gegrilltes Schweinefleisch mit Reisnudeln und Salat",
+      "price": 16.9,
+      "category": "Schweinefleischgerichte"
+    },
+    {
+      "name": "Muc Xao Cay",
+      "description": "frisch gebratener Tintenfisch mit 5 Kräutern und Basilikum, dazu Reis (leicht scharf)",
+      "price": 14.99,
+      "category": "Tintenfischgerichte"
+    },
+    {
+      "name": "Muc Xao",
+      "description": "gebratener Tintenfisch mit Gemüse und Basilikum, dazu Reis (leicht scharf)",
+      "price": 14.99,
+      "category": "Tintenfischgerichte"
+    },
+    {
+      "name": "Ca Nuon Xa",
+      "description": "gegrillte Dorade mit Zitronengras, Koriander und 5 Kräutern, dazu Reis (leicht scharf)",
+      "price": 17.5,
+      "category": "Dorade"
+    },
+    {
+      "name": "Tom Xao Tieu",
+      "description": "gebratene Garnelen mit grünem Pfeffer, Ananas, Paprika und Austern-Sauce (leicht scharf)",
+      "price": 17.9,
+      "category": "Garnelen"
+    },
+    {
+      "name": "Menü 201",
+      "description": "2 Lachs Röllchen, 2 Gurken Röllchen, 2 Rettich Röllchen, 3 California Röllchen und 3 Alaska Röllchen, dazu eingelegter Ingwer (Gari), grüner Meerrettich (Wasabi) und Soja-Sauce",
+      "price": 9.99,
+      "category": "Sushi Menüs"
+    },
+    {
+      "name": "Menü 202",
+      "description": "3 Nigiri (Lachs,Thunfisch,Eierstich), 2 Lachs Röllchen, 2 Gurken Röllchen und 2 Rettich Röllchen, dazu eingelegter Ingwer (Gari), grüner Meerrettich (Wasabi) und Soja-Sauce",
+      "price": 9.99,
+      "category": "Sushi Menüs"
+    },
+    {
+      "name": "Menü 203",
+      "description": "3 Nigiri (Lachs, Thunfisch, Eierstich), 3 Gurken Röllchen, 3 Lachs Röllchen, 3 Rettich Röllchen und 3 Thunfisch Röllchen, dazu eingelegter Ingwer (Gari), grüner Meerrettich (Wasabi) und Soja-Sauce",
+      "price": 13.5,
+      "category": "Sushi Menüs"
+    },
+    {
+      "name": "Menü 204",
+      "description": "Sake Set (nur Lachs), 2 Nigiri, 6 Lachs Röllchen (Alaska, Temaki, kleine Sashimi), dazu eingelegter Ingwer (Gari), grüner Meerrettich (Wasabi) und Soja-Sauce",
+      "price": 15.99,
+      "category": "Sushi Menüs"
+    },
+    {
+      "name": "Menü 205",
+      "description": "3 Nigiri (Lachs,Thunfisch,Eierstich), 3 California Röllchen, 3 Tobiko Röllchen, dazu eingelegter Ingwer (Gari), grüner Meerrettich (Wasabi) und Soja-Sauce",
+      "price": 13.9,
+      "category": "Sushi Menüs"
+    },
+    {
+      "name": "Menü 206",
+      "description": "2 Nigiri (Lachs,Thunfisch), 6 Lachs Röllchen, 6 Thunfisch Röllchen, dazu eingelegter Ingwer (Gari), grüner Meerrettich (Wasabi) und Soja-Sauce",
+      "price": 14.9,
+      "category": "Sushi Menüs"
+    },
+    {
+      "name": "Menü 207",
+      "description": "6 Gurken Röllchen, 6 Lachs Röllchen, 6 Thunfisch Röllchen, dazu eingelegter Ingwer (Gari), grüner Meerrettich (Wasabi) und Soja-Sauce",
+      "price": 13.99,
+      "category": "Sushi Menüs"
+    },
+    {
+      "name": "Menü 208",
+      "description": "5 Nigiri (Lachs, Thunfisch, Makrele, Eierstich, Scampi), 6 Lachs Röllchen, dazu eingelegter Ingwer (Gari), grüner Meerrettich (Wasabi) und Soja-Sauce",
+      "price": 15.6,
+      "category": "Sushi Menüs"
+    },
+    {
+      "name": "Menü 209",
+      "description": "18 Röllchen mit 9 verschiedenen Makis, dazu eingelegter Ingwer (Gari), grüner Meerrettich (Wasabi) und Soja-Sauce",
+      "price": 15.9,
+      "category": "Sushi Menüs"
+    },
+    {
+      "name": "Menü 210",
+      "description": "5 Nigiri (Avocado, Weißrettich, Eierstich, Gelbrettich, Tonkupilzen), 3 Avocado Röllchen, 3 Rettich Röllchen, 3 Kürbis Röllchen, 3 Gurken Röllchen, dazu eingelegter Ingwer (Gari), grüner Meerrettich (Wasabi) und Soja-Sauce",
+      "price": 13.99,
+      "category": "Sushi Menüs"
+    },
+    {
+      "name": "Menü 211",
+      "description": "2 Inari, 2 Eierstich, 4 Futo Röllchen (Eierstich und Gemüse), dazu eingelegter Ingwer (Gari), grüner Meerrettich (Wasabi) und Soja-Sauce",
+      "price": 12.5,
+      "category": "Sushi Menüs"
+    },
+    {
+      "name": "Menü 212",
+      "description": "5 Nigiri (Lachs, Thunfisch, Tintenfisch, Eierstich, Scampi), 6 Regenbogen Röllchen, dazu eingelegter Ingwer (Gari), grüner Meerrettich (Wasabi) und Soja-Sauce",
+      "price": 19.99,
+      "category": "Sushi Menüs"
+    },
+    {
+      "name": "Menü 213",
+      "description": "6 Lachs Röllchen, 6 Thunfisch Röllchen, 6 California Röllchen, dazu eingelegter Ingwer (Gari), grüner Meerrettich (Wasabi) und Soja-Sauce",
+      "price": 14.9,
+      "category": "Sushi Menüs"
+    },
+    {
+      "name": "Menü 214",
+      "description": "3 Avocado Röllchen, 3 Rettich Röllchen, 3 Kürbis Röllchen, 3 Gurken Röllchen, 3 Spinat Röllchen, 3 Kapa Frischkäse, dazu eingelegter Ingwer (Gari), grüner Meerrettich (Wasabi) und Soja-Sauce",
+      "price": 12.99,
+      "category": "Sushi Menüs"
+    },
+    {
+      "name": "Menü 215",
+      "description": "3 Nigiri (Lachs, Thunfisch, Scampi), 4 Lachs Sandwichs, 4 Avocado Sandwichs, dazu eingelegter Ingwer (Gari), grüner Meerrettich (Wasabi) und Soja-Sauce",
+      "price": 18.9,
+      "category": "Sushi Menüs"
+    },
+    {
+      "name": "Menü 216",
+      "description": "3 Nigiri (Lachs, Thunfisch, Scampi), 3 Lachs Röllchen, 3 Thunfisch Röllchen, 3 Tobiko Röllchen, 3 California Röllchen, dazu eingelegter Ingwer (Gari), grüner Meerrettich (Wasabi) und Soja-Sauce",
+      "price": 18.9,
+      "category": "Sushi Menüs"
+    },
+    {
+      "name": "Menü 217",
+      "description": "3 verschiedene Inside-Out-Maki nach Wahl (außer Spezial Maki), dazu eingelegter Ingwer (Gari), grüner Meerrettich (Wasabi) und Soja-Sauce",
+      "price": 17.9,
+      "category": "Sushi Menüs"
+    },
+    {
+      "name": "Menü 218",
+      "description": "5 verschiedene Nigiri, 2 Thunfisch Röllchen, 2 Lachs Röllchen, 2 Gurken Röllchen, 2 Rettich Röllchen, 2 Kürbis Röllchen, 2 Avocado Röllchen, dazu eingelegter Ingwer (Gari), grüner Meerrettich (Wasabi) und Soja-Sauce",
+      "price": 18.9,
+      "category": "Sushi Menüs"
+    },
+    {
+      "name": "Menü 219",
+      "description": "7 Nigiri (Lachs, Thunfisch, Weißfisch, Tintenfisch, Scampi, Makrele, Unagi), 6 Thunfisch Röllchen, 6 Lachs Röllchen, dazu eingelegter Ingwer (Gari), grüner Meerrettich (Wasabi) und Soja-Sauce",
+      "price": 23.9,
+      "category": "Sushi Menüs"
+    },
+    {
+      "name": "Menü 220",
+      "description": "FÜR 2 PERSONEN: 12 Nigiri (Lachs, Thunfisch, Scampi, Makrele, Rotmuschel, Oktopus, Jakobsmuschel, Tintenfisch, Eierstich, Weißfisch, Lachskaviar, Fliegende Fischroggen), 6 Avocado Röllchen, 6 Lachs Röllchen, 6 Spezial California Röllchen, dazu eingelegter Ingwer (Gari), grüner Meerrettich (Wasabi) und Soja-Sauce",
+      "price": 43.9,
+      "category": "Sushi Menüs"
+    },
+    {
+      "name": "Menü 221",
+      "description": "PARTY-PLATTE: 20 Nigiri (Lachs, Thunfisch, Scampi, Weißfisch, Lachskaviar, Jakobsmuschel, Unagi, Rotmuschel, Eierstich, Makrele, Tintenfisch), 6 Avocado Röllchen, 6 Gurken Röllchen, 3 Lachs Röllchen, 3 Thunfisch Röllchen, 6 Alaska Röllchen, 6 Spezial California Röllchen, Sashimi (Lachs,Thunfisch), dazu eingelegter Ingwer (Gari), grüner Meerrettich (Wasabi) und Soja-Sauce",
+      "price": 89.9,
+      "category": "Sushi Menüs"
+    },
+    {
+      "name": "Sakedon",
+      "description": "mit Lachs auf Sushi Reis",
+      "price": 14.5,
+      "category": "Sushi in der Schale"
+    },
+    {
+      "name": "Tekadon",
+      "description": "mit Thunfisch auf Sushi Reis",
+      "price": 16.5,
+      "category": "Sushi in der Schale"
+    },
+    {
+      "name": "Chirashisushi",
+      "description": "verschiedene rohe Fischsorten auf Sushi Reis",
+      "price": 18.9,
+      "category": "Sushi in der Schale"
+    },
+    {
+      "name": "Sashimi Moriawase groß",
+      "description": "9 verschiedene rohe Fischsorten",
+      "price": 25.9,
+      "category": "Sashimi"
+    },
+    {
+      "name": "Sashimi Moriawase klein",
+      "description": "verschiedene rohe Fischsorten",
+      "price": 19.9,
+      "category": "Sashimi"
+    },
+    {
+      "name": "Sashimi Sake",
+      "description": "mit Lachs",
+      "price": 16.9,
+      "category": "Sashimi"
+    },
+    {
+      "name": "Sashimi Maguro",
+      "description": "mit Thunfisch",
+      "price": 19.9,
+      "category": "Sashimi"
+    },
+    {
+      "name": "Sashimi Sake Maguro",
+      "description": "mit Lachs und Thunfisch",
+      "price": 17.9,
+      "category": "Sashimi"
+    },
+    {
+      "name": "Sake Nigiri",
+      "description": "mit Lachs",
+      "price": 3.3,
+      "category": "Nigiri"
+    },
+    {
+      "name": "Maguro Nigiri",
+      "description": "mit Thunfisch",
+      "price": 3.3,
+      "category": "Nigiri"
+    },
+    {
+      "name": "Shiromi Nigiri",
+      "description": "mit Weißfisch",
+      "price": 3.4,
+      "category": "Nigiri"
+    },
+    {
+      "name": "Kani Nigiri",
+      "description": "mit Krabbenfleisch",
+      "price": 2.6,
+      "category": "Nigiri"
+    },
+    {
+      "name": "Ebi Nigiri",
+      "description": "mit Scampi",
+      "price": 3.6,
+      "category": "Nigiri"
+    },
+    {
+      "name": "Ama Ebi Nigiri",
+      "description": "süßer Scampi",
+      "price": 3.7,
+      "category": "Nigiri"
+    },
+    {
+      "name": "Ikura Nigiri",
+      "description": "mit Lachskaviar",
+      "price": 4.2,
+      "category": "Nigiri"
+    },
+    {
+      "name": "Tobiko Nigiri",
+      "description": "Fliegender-Fischroggen",
+      "price": 3.4,
+      "category": "Nigiri"
+    },
+    {
+      "name": "Unagi Nigiri",
+      "description": "mit Seeaal",
+      "price": 4.5,
+      "category": "Nigiri"
+    },
+    {
+      "name": "Saba Nigiri",
+      "description": "mit Makrele",
+      "price": 2.9,
+      "category": "Nigiri"
+    },
+    {
+      "name": "Ika Nigiri",
+      "description": "mit Tintenfisch",
+      "price": 2.7,
+      "category": "Nigiri"
+    },
+    {
+      "name": "Tako Nigiri",
+      "description": "mit Oktopus",
+      "price": 2.7,
+      "category": "Nigiri"
+    },
+    {
+      "name": "Hokkigai Nigiri",
+      "description": "mit Trogmuschel",
+      "price": 3.8,
+      "category": "Nigiri"
+    },
+    {
+      "name": "Hotategai Nigiri",
+      "description": "mit Jakobsmuschel",
+      "price": 3.99,
+      "category": "Nigiri"
+    },
+    {
+      "name": "Tamago Nigiri",
+      "description": "mit Eierstich",
+      "price": 2.3,
+      "category": "Nigiri"
+    },
+    {
+      "name": "Inari Nigiri",
+      "description": "vegetarisch - Tofutasche mit Reis",
+      "price": 2.3,
+      "category": "Nigiri"
+    },
+    {
+      "name": "Shitake Nigiri",
+      "description": "vegetarisch - mit Tonkur-Pilzen",
+      "price": 2.3,
+      "category": "Nigiri"
+    },
+    {
+      "name": "Avocado Nigiri",
+      "description": "vegetarisch - mit Avocado",
+      "price": 2.3,
+      "category": "Nigiri"
+    },
+    {
+      "name": "Kürbis Nigiri",
+      "description": "vegetarisch - mit eingelegtem Kürbis",
+      "price": 2.3,
+      "category": "Nigiri"
+    },
+    {
+      "name": "Singko Nigiri",
+      "description": "vegetarisch - mit eingelegtem Gelbrettich",
+      "price": 2.3,
+      "category": "Nigiri"
+    },
+    {
+      "name": "Everest Sandwich",
+      "description": "mit Fliegende-Fischroggen und Mayonnaise",
+      "price": 6.9,
+      "category": "Sushi Sandwich"
+    },
+    {
+      "name": "Tekka Sandwich",
+      "description": "scharf - mit Thunfisch, Frühlingszwiebeln und Chili",
+      "price": 6.9,
+      "category": "Sushi Sandwich"
+    },
+    {
+      "name": "Playcu Sandwich",
+      "description": "mit gedämpften Thunfisch, Sesamkörnern und nach Japan Art gewürzt",
+      "price": 6.9,
+      "category": "Sushi Sandwich"
+    },
+    {
+      "name": "Himalaja Sandwich",
+      "description": "mit gedämpften Thunfisch, Sesamkörnern und Mayonnaise",
+      "price": 6.9,
+      "category": "Sushi Sandwich"
+    },
+    {
+      "name": "Alpen Sandwich",
+      "description": "mit Lachs und Avocado",
+      "price": 6.9,
+      "category": "Sushi Sandwich"
+    },
+    {
+      "name": "Alaska Temaki",
+      "description": "mit Lachs und Avocado",
+      "price": 5.6,
+      "category": "Temaki"
+    },
+    {
+      "name": "California Temaki",
+      "description": "mit Thunfisch, Frühlingszwiebeln und Chili",
+      "price": 5.5,
+      "category": "Temaki"
+    },
+    {
+      "name": "Unagi Temaki",
+      "description": "mit Aal und Gurken",
+      "price": 6.0,
+      "category": "Temaki"
+    },
+    {
+      "name": "Negitoro Temaki",
+      "description": "mit Thunfisch und Frühlingszwiebeln",
+      "price": 6.2,
+      "category": "Temaki"
+    },
+    {
+      "name": "Kani Maki",
+      "description": "mit Krabbenfleisch",
+      "price": 4.2,
+      "category": "Nori Maki"
+    },
+    {
+      "name": "Sake Maki",
+      "description": "als Lachsrolle",
+      "price": 4.8,
+      "category": "Nori Maki"
+    },
+    {
+      "name": "Tekka Maki",
+      "description": "als Thunfischrolle",
+      "price": 5.3,
+      "category": "Nori Maki"
+    },
+    {
+      "name": "Saba Maki",
+      "description": "mit Makrele und Frühlingszwiebeln",
+      "price": 4.6,
+      "category": "Nori Maki"
+    },
+    {
+      "name": "Unagi Maki",
+      "description": "als Flußaalrolle",
+      "price": 6.4,
+      "category": "Nori Maki"
+    },
+    {
+      "name": "Ebi Maki",
+      "description": "als Scampirolle",
+      "price": 5.99,
+      "category": "Nori Maki"
+    },
+    {
+      "name": "Negitoro Maki",
+      "description": "mit gehacktem Thunfisch und Frühlingszwiebeln",
+      "price": 6.3,
+      "category": "Nori Maki"
+    },
+    {
+      "name": "Yaki Toro Maki",
+      "description": "mit gedämpftem Thunfisch, Aal, Sesamkörnern und nach Japanischer Art gewürzt",
+      "price": 6.7,
+      "category": "Nori Maki"
+    },
+    {
+      "name": "Tamago Maki",
+      "description": "mit Eierstich",
+      "price": 3.99,
+      "category": "Nori Maki"
+    },
+    {
+      "name": "Kappa Maki",
+      "description": "als Gurkenrolle",
+      "price": 3.8,
+      "category": "Nori Maki"
+    },
+    {
+      "name": "Avocado Maki",
+      "description": "vegetarisch - mit Avocado",
+      "price": 4.1,
+      "category": "Nori Maki"
+    },
+    {
+      "name": "Schinko Maki",
+      "description": "vegetarisch - als Rettichrolle",
+      "price": 3.99,
+      "category": "Nori Maki"
+    },
+    {
+      "name": "Kampio Maki",
+      "description": "vegetarisch - als Kürbisrolle",
+      "price": 3.8,
+      "category": "Nori Maki"
+    },
+    {
+      "name": "Negi-Philaden Maki",
+      "description": "mit Frischkäse und Sesam",
+      "price": 3.5,
+      "category": "Nori Maki"
+    },
+    {
+      "name": "Shitake Maki",
+      "description": "vegetarisch - mit Tonkur-Pilzen",
+      "price": 3.9,
+      "category": "Nori Maki"
+    },
+    {
+      "name": "Futo Maki",
+      "description": "vegetarisch - 4 Stück mit Eierstich und verschiedenem Gemüse",
+      "price": 5.1,
+      "category": "Nori Maki"
+    },
+    {
+      "name": "California Inside-Out-Maki",
+      "description": "vegetarisch - mit Surimi, Avocado und Sesam ummantelt",
+      "price": 5.99,
+      "category": "Inside-Out-Maki"
+    },
+    {
+      "name": "Spezial California Inside-Out-Maki",
+      "description": "mit Surimi, Avocado und Fliegender-Fischroggen",
+      "price": 6.5,
+      "category": "Inside-Out-Maki"
+    },
+    {
+      "name": "Alaska Inside-Out-Maki",
+      "description": "mit Lachs, Avocado und mit Sesam ummantelt",
+      "price": 6.8,
+      "category": "Inside-Out-Maki"
+    },
+    {
+      "name": "Sakekawa Inside-Out-Maki",
+      "description": "mit gegrillter Lachshaut, Mayonnaise, Gurken und mit Sesam ummantelt",
+      "price": 5.99,
+      "category": "Inside-Out-Maki"
+    },
+    {
+      "name": "Hawaii Inside-Out-Maki",
+      "description": "mit Thunfisch, Avocado und mit Sesam ummantelt",
+      "price": 6.2,
+      "category": "Inside-Out-Maki"
+    },
+    {
+      "name": "Tobiko Inside-Out-Maki",
+      "description": "mit Lachs, Avocado und mit Fliegender-Fischroggen ummantelt",
+      "price": 6.3,
+      "category": "Inside-Out-Maki"
+    },
+    {
+      "name": "Tasu Inside-Out-Maki",
+      "description": "mit Scampi, Surimi, Mayonnaise, Eissalat und Fliegender-Fischroggen",
+      "price": 6.99,
+      "category": "Inside-Out-Maki"
+    },
+    {
+      "name": "Sake Philadelphia Inside-Out-Maki",
+      "description": "mit Lachs, Gurken, Frischkäse und mit Sesam ummantelt",
+      "price": 6.5,
+      "category": "Inside-Out-Maki"
+    },
+    {
+      "name": "Unakyu Inside-Out-Maki",
+      "description": "mit Flussaal, Gurke und mit Sesam ummantelt",
+      "price": 6.9,
+      "category": "Inside-Out-Maki"
+    },
+    {
+      "name": "Tori Karaage Inside-Out-Maki",
+      "description": "mit frittierten Hühnchenstücken, Gurken, Mayonnaise und mit Sesam ummantelt",
+      "price": 6.5,
+      "category": "Inside-Out-Maki"
+    },
+    {
+      "name": "Gomaae Maki",
+      "description": "vegetarisch - mit Spinat, Sesam-Sauce und mit Sesam ummantelt",
+      "price": 5.50,
+      "category": "Vegetarische Maki"
+    },
+    {
+      "name": "Italia Maki",
+      "description": "vegetarisch - mit Basilikum, Avocado, Tomaten, Mozzarella und mit Sesam ummantelt",
+      "price": 5.90,
+      "category": "Vegetarische Maki"
+    },
+    {
+      "name": "Kappa Philadel",
+      "description": "vegetarisch - mit Gurken, Frischkäse und mit Sesam ummantelt",
+      "price": 5.20,
+      "category": "Vegetarische Maki"
+    },
+    {
+      "name": "Avocado Philadel",
+      "description": "vegetarisch - mit Avocado, Frischkäse und mit Sesam ummantelt",
+      "price": 5.70,
+      "category": "Vegetarische Maki"
+    },
+    {
+      "name": "Gemüse Philadel",
+      "description": "vegetarisch - mit Frischkäse, Paprika, Eisbergsalat, Gurken und mit Sesam ummantelt",
+      "price": 5.70,
+      "category": "Vegetarische Maki"
+    },
+    {
+      "name": "Regenbogen Maki",
+      "description": "mit Avocado, Gurken, Thunfisch, Avocado und mit Lachs ummantelt",
+      "price": 8.99,
+      "category": "Spezial-Maki"
+    },
+    {
+      "name": "Spezial Italia Maki",
+      "description": "mit Lachs, Basilikum, Avocado, Tomaten, Mozzarella und mit Tobiko ummantelt",
+      "price": 7.99,
+      "category": "Spezial-Maki"
+    },
+    {
+      "name": "Weiß in Rot",
+      "description": "mit gedämpftem Thunfisch, Scampi, Sesamkörnern, Mayonnaise und mit Tobiko ummantelt",
+      "price": 7.99,
+      "category": "Spezial-Maki"
+    },
+    {
+      "name": "Ebi Fry Kiss",
+      "description": "mit Ebifurai, Gurken, Lolorosso und mit Sesam ummantelt",
+      "price": 8.70,
+      "category": "Spezial-Maki"
+    },
+    {
+      "name": "Spezial Tasu Maki",
+      "description": "mit Scampi, Surimi, Mayonnaise, Eissalat, Fliegender-Fischroggen und mit Tobiko ummantelt",
+      "price": 8.50,
+      "category": "Spezial-Maki"
+    },
+    {
+      "name": "Mango",
+      "description": "mit Mango und Frischkäse",
+      "price": 7.50,
+      "category": "Spezial-Maki"
+    },
+    {
+      "name": "Chuoi Chien",
+      "description": "gebratene Banane mit Honig",
+      "price": 4.99,
+      "category": "Desserts"
+    },
+    {
+      "name": "Dua Chien",
+      "description": "gebratene Ananas mit Honig",
+      "price": 4.99,
+      "category": "Desserts"
+    },
+    {
+      "name": "Coca Cola (1,0l)",
+      "description": "Literpreis: 3.05€, Pfand: 0.15€",
+      "price": 3.20,
+      "category": "Getränke"
+    },
+    {
+      "name": "Coca Cola Light (1,0l)",
+      "description": "Literpreis: 3.05€, Pfand: 0.15€",
+      "price": 3.20,
+      "category": "Getränke"
+    },
+    {
+      "name": "Fanta (1,0l)",
+      "description": "Literpreis: 3.05€, Pfand: 0.15€",
+      "price": 3.20,
+      "category": "Getränke"
+    },
+    {
+      "name": "Spezi (1,0l)",
+      "description": "Literpreis: 3.05€, Pfand: 0.15€",
+      "price": 3.20,
+      "category": "Getränke"
+    },
+    {
+      "name": "Mineralwasser (1,0l) ohne Kohlensäure",
+      "description": "Literpreis: 2.85€, Pfand: 0.15€",
+      "price": 3,
+      "category": "Getränke"
+    },
+    {
+      "name": "Mineralwasser (1,0l) mit Kohlensäure",
+      "description": "Literpreis: 2.85€, Pfand: 0.15€",
+      "price": 3,
+      "category": "Getränke"
+    },
+    {
+      "name": "Lychee Saft (0,25l)",
+      "description": "Literpreis: 12.00€",
+      "price": 3.00,
+      "category": "Getränke"
+    },
+    {
+      "name": "Mango Saft (0,25l)",
+      "description": "Literpreis: 12.00€",
+      "price": 3.00,
+      "category": "Getränke"
+    },
+    {
+      "name": "Apfelsaft (1,0l)",
+      "description": "Literpreis: 3.00€",
+      "price": 3.00,
+      "category": "Getränke"
+    },
+    {
+      "name": "Orangensaft (1,0l)",
+      "description": "Literpreis: 3.00€",
+      "price": 3.00,
+      "category": "Getränke"
+    },
+    {
+      "name": "Apfelschorle (1,0l)",
+      "description": "Literpreis: 2.85€, Pfand: 0.15€",
+      "price": 3,
+      "category": "Getränke"
+    },
+    {
+      "name": "SaiGon Bier (0,33l)",
+      "description": "vietnamesisches Bier, Literpreis: 9.09€",
+      "price": 3.00,
+      "category": "Bier"
+    },
+    {
+      "name": "Signa Bier (0,33l)",
+      "description": "thailändisches Bier, Literpreis: 9.09€",
+      "price": 3.00,
+      "category": "Bier"
+    },
+    {
+      "name": "Helles Bier (0,5l)",
+      "description": "Literpreis: 5.84€, Pfand: 0.08€",
+      "price": 3,
+      "category": "Bier"
+    },
+    {
+      "name": "Dunkles Bier (0,5l)",
+      "description": "Literpreis: 5.84€, Pfand: 0.08€",
+      "price": 3,
+      "category": "Bier"
+    },
+    {
+      "name": "Weißbier (0,5l)",
+      "description": "Literpreis: 5.84€, Pfand: 0.08€",
+      "price": 3,
+      "category": "Bier"
+    },
+    {
+      "name": "Chianti (0,75l)",
+      "description": "Literpreis: 14.67€",
+      "price": 11.00,
+      "category": "Rotwein"
+    },
+    {
+      "name": "Pino Grigio (0,75l)",
+      "description": "Literpreis: 14.67€",
+      "price": 11.00,
+      "category": "Weißwein"
+    },
+    {
+      "name": "Soave (0,75l)",
+      "description": "Literpreis: 14.67€",
+      "price": 11.00,
+      "category": "Weißwein"
+    },
+    {
+      "name": "Chardonay (0,75l)",
+      "description": "Literpreis: 14.67€",
+      "price": 11.00,
+      "category": "Weißwein"
+    },
+    {
+      "name": "Pflaumen Wein (0,5l)",
+      "description": "Literpreis: 18.00€",
+      "price": 9.00,
+      "category": "Asiatischer Wein"
+    },
+    {
+      "name": "Reiswein-Sake (0,5l)",
+      "description": "Literpreis: 24.00€",
+      "price": 12.00,
+      "category": "Asiatischer Wein"
+    }
+  ]
+}

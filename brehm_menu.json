@@ -1,0 +1,95 @@
+{
+  "restaurant": "Metzgerei Brehm",
+  "items": [
+    {
+      "name": "Gefüllte Paprika mit Reis und Kräutersößchen",
+      "description": "Vegetarisches Gericht",
+      "price": 7.6,
+      "category": "Vegetarisch"
+    },
+    {
+      "name": "Kartoffelsuppe mit Würstchen und Semmel",
+      "description": "Spargericht",
+      "price": 6.5,
+      "category": "Spargericht"
+    },
+    {
+      "name": "Rindersaftgulasch mit Semmelknödel",
+      "description": "Hauptgericht",
+      "price": 8.0,
+      "category": "Hauptgericht"
+    },
+    {
+      "name": "Kasspressknödel mit Butter und Salat",
+      "description": "Vegetarisches Gericht",
+      "price": 7.6,
+      "category": "Vegetarisch"
+    },
+    {
+      "name": "2 Hendlkeulen mit Kartoffelsalat",
+      "description": "Spargericht",
+      "price": 6.5,
+      "category": "Spargericht"
+    },
+    {
+      "name": "Holzfällersteak mit Rosmarinkartoffeln und Dip",
+      "description": "Hauptgericht",
+      "price": 8.0,
+      "category": "Hauptgericht"
+    },
+    {
+      "name": "Rahmschwammerl mit Semmelknödel",
+      "description": "Vegetarisches Gericht",
+      "price": 7.6,
+      "category": "Vegetarisch"
+    },
+    {
+      "name": "Saure Bratwürst mit Kartoffeln",
+      "description": "Spargericht",
+      "price": 6.5,
+      "category": "Spargericht"
+    },
+    {
+      "name": "Gebackene Hühnerbrust mit Wedges und Dip",
+      "description": "Hauptgericht",
+      "price": 8.0,
+      "category": "Hauptgericht"
+    },
+    {
+      "name": "Gemüsestrudel auf Tomatensugo",
+      "description": "Vegetarisches Gericht",
+      "price": 7.6,
+      "category": "Vegetarisch"
+    },
+    {
+      "name": "Knödelgröstl mit Ei und Braten",
+      "description": "Spargericht",
+      "price": 6.5,
+      "category": "Spargericht"
+    },
+    {
+      "name": "Saftige Schweinelende auf Tagliatelle Gorgonzola",
+      "description": "Hauptgericht",
+      "price": 8.0,
+      "category": "Hauptgericht"
+    },
+    {
+      "name": "Milchreis mit Kirschen",
+      "description": "Vegetarisches Gericht",
+      "price": 7.6,
+      "category": "Vegetarisch"
+    },
+    {
+      "name": "Leberkäs mit Ei und Kartoffelsalat",
+      "description": "Spargericht",
+      "price": 6.5,
+      "category": "Spargericht"
+    },
+    {
+      "name": "Gebackener Seelachs mit Kartoffelsalat und Remoulade",
+      "description": "Hauptgericht",
+      "price": 8.1,
+      "category": "Hauptgericht"
+    }
+  ]
+}

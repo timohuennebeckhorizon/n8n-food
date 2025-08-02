@@ -1,0 +1,194 @@
+{
+  "M1": {
+    "name": "Dal Maharani",
+    "price": 9.90
+  },
+  "M2": {
+    "name": "Chana Masala",
+    "price": 9.90
+  },
+  "M3": {
+    "name": "Vegetable Masala",
+    "price": 9.90
+  },
+  "M4": {
+    "name": "Palak Paneer",
+    "price": 10.50
+  },
+  "M5": {
+    "name": "Paneer Masala",
+    "price": 10.50
+  },
+  "M6": {
+    "name": "Matar Paneer",
+    "price": 10.50
+  },
+  "M7": {
+    "name": "Sabzi Kofta",
+    "price": 10.50
+  },
+  "M8": {
+    "name": "Sabzi Mango",
+    "price": 10.50
+  },
+  "M15": {
+    "name": "Punjabi Chicken Curry",
+    "price": 11.30
+  },
+  "M16": {
+    "name": "Chicken Sabzi",
+    "price": 11.30
+  },
+  "M17": {
+    "name": "Chicken Masala",
+    "price": 11.30
+  },
+  "M18": {
+    "name": "Chicken Cocos",
+    "price": 11.30
+  },
+  "M19": {
+    "name": "Karahi Murgh",
+    "price": 11.30
+  },
+  "M20": {
+    "name": "Mango Chicken",
+    "price": 11.30
+  },
+  "M21": {
+    "name": "Butter Chicken",
+    "price": 11.30
+  },
+  "M25": {
+    "name": "Lamm Okra Curry",
+    "price": 12.10
+  },
+  "M26": {
+    "name": "Saag Ghosht",
+    "price": 12.10
+  },
+  "M27": {
+    "name": "Mughlai Meat",
+    "price": 12.10
+  },
+  "M28": {
+    "name": "Keema Matar",
+    "price": 12.10
+  },
+  "M32": {
+    "name": "Ente Mango",
+    "price": 12.30
+  },
+  "M33": {
+    "name": "Karahi Batak",
+    "price": 12.30
+  },
+  "M34": {
+    "name": "Ente Moti Mahal",
+    "price": 12.30
+  },
+  "M38": {
+    "name": "Fisch Tomate",
+    "price": 12.30
+  },
+  "M39": {
+    "name": "Fisch Chili",
+    "price": 12.30
+  },
+  "M40": {
+    "name": "Fisch Masala",
+    "price": 12.30
+  },
+  "M45": {
+    "name": "Vegetable Thali",
+    "price": 12.30
+  },
+  "M46": {
+    "name": "Moti Mahal Thali",
+    "price": 12.70
+  },
+  "M47": {
+    "name": "Moti Mahal Fisch Thali",
+    "price": 13.20
+  },
+  "M50": {
+    "name": "Chicken Tikka",
+    "price": 13.90
+  },
+  "M51": {
+    "name": "Achari Chicken Tikka",
+    "price": 13.90
+  },
+  "M52": {
+    "name": "Haryali Malai Kebab",
+    "price": 13.90
+  },
+  "M53": {
+    "name": "Fisch Tikka",
+    "price": 13.90
+  },
+  "M54": {
+    "name": "Botti Kabab",
+    "price": 15.50
+  },
+  "M55": {
+    "name": "Mixed Grill Platte",
+    "price": 16.50
+  },
+  "M56": {
+    "name": "Jheenga Tandoori",
+    "price": 17.50
+  },
+  "M60": {
+    "name": "Salat Paneer Tikka",
+    "price": 11.50
+  },
+  "M61": {
+    "name": "Indischer Salat",
+    "price": 11.50
+  },
+  "M62": {
+    "name": "Salat Botti Kebab",
+    "price": 14.50
+  },
+  "M63": {
+    "name": "Salat Tandoori Jheenga",
+    "price": 16.50
+  },
+  "M65": {
+    "name": "Naan",
+    "price": 3.30
+  },
+  "M66": {
+    "name": "Lassan Kulcha",
+    "price": 3.60
+  },
+  "M67": {
+    "name": "Butter Naan",
+    "price": 3.60
+  },
+  "M68": {
+    "name": "Paneer Kulcha",
+    "price": 4.20
+  },
+  "M69": {
+    "name": "Kheere Ka Raita",
+    "price": 4.20
+  },
+  "M70": {
+    "name": "Portion Basmati-Reis",
+    "price": 4.10
+  },
+  "M75": {
+    "name": "Mango-Cream mit Vanille-Eis",
+    "price": 4.90
+  },
+  "M76": {
+    "name": "Gulab Jamon",
+    "price": 4.90
+  },
+  "M77": {
+    "name": "Moti Mahal Teller",
+    "price": 8.90
+  }
+}

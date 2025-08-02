@@ -1,0 +1,558 @@
+{
+    "M1": {
+        "name": "24 Maki- 8 Gurken, 8 Avocado, 4 Rettich, 4 Kürbis",
+        "price": "8,90"
+    },
+    "M2": {
+        "name": "24 Maki- 8 Lachs, 8 Gurken, 8 Thunfisch",
+        "price": "10,90"
+    },
+    "M3": {
+        "name": "16 Maki-4 Lachs, 4 Gurken, 4 Thunfisch, 4 Avocado, 8 Uramaki-4 Tobiko, 4 California",
+        "price": "11,50"
+    },
+    "M4": {
+        "name": "3 Nigiri- Lachs, Thunfisch, Scampi, 8 Uramaki- 4 Tobiko, 4 California",
+        "price": "11,50"
+    },
+    "M5": {
+        "name": "16 Maki-4 Lachs, 4 Gurken, 4 Thunfisch, 4 Avocado, 2 Nigiri-Lachs, Thunfisch",
+        "price": "11,50"
+    },
+    "M6": {
+        "name": "24 Uramaki-8 Tobiko, 8 Alaska, 8 California",
+        "price": "13,90"
+    },
+    "M7": {
+        "name": "16 Maki-Gurken, Rettich, Avocado, Kürbis, 8 Uramaki-Mango mit Frischkäse",
+        "price": "10,00"
+    },
+    "M8": {
+        "name": "24 Maki- 4 Lachs, 4 Gurken, 4 Thunfisch, 4 Avocado, 4 Scampi, 4 Flußaal",
+        "price": "11,50"
+    },
+    "M9": {
+        "name": "16 Uramaki- California, Alaska, 8 Maki- 4 Lachs, 4 Thunfisch",
+        "price": "13,90"
+    },
+    "M10": {
+        "name": "8 Maki- 4 Gurken, 4 Avocado, 6 Nigiri- Lachs, Makrele, Thunfisch, Scampi, Eierstich, Tintenfisch",
+        "price": "14,50"
+    },
+    "M11": {
+        "name": "8 Uramaki- 4 Tobiko-, 4 California, 8 Maki- 4 Gurken, 4 Avocado, 4 Nigiri- verschieden",
+        "price": "15,50"
+    },
+    "M12": {
+        "name": "8 Maki-4 Lachs, 4 Gurken, 8 Uramaki- 4 Alaska-, 4 Tobiko-California, 8 Nigiri- verschieden",
+        "price": "25,90"
+    },
+    "M13": {
+        "name": "16 Uramaki- 8 Tobiko, 8 California, 16 Maki- 4 Gurken, 4 Lachs, 4 Avocado, 4 Thunfisch, 10 Nigiri- Verschieden",
+        "price": "35,90"
+    },
+    "M15": {
+        "name": "8 Maki-4 Lachs, 4 Gurken, 8 Uramaki-4 Tobiko, 4 California",
+        "price": "8,90"
+    },
+    "M16": {
+        "name": "8 Maki- gekochte Lachs und Gurken, 8 Uramaki-gekochte Lachs und Gurken",
+        "price": "8,50"
+    },
+    "M17": {
+        "name": "Sake Crunchy mit Lachs und Avocado",
+        "price": "9,90"
+    },
+    "M18": {
+        "name": "Tekka Crunchy mit Thunfisch und Avocado",
+        "price": "11,50"
+    },
+    "M19": {
+        "name": "Ebi Crunchy mit Garnele und Avocado",
+        "price": "10,50"
+    },
+    "M20": {
+        "name": "Vegi Crunchy mit Gurken und Avocado",
+        "price": "8,90"
+    },
+    "A10": {
+        "name": "Salmon Bowl mit Lachs",
+        "price": "12,50"
+    },
+    "A11": {
+        "name": "Chicken Bowl mit Hühnerfleisch",
+        "price": "11,00"
+    },
+    "A12": {
+        "name": "Tofu Bowl mit Tofu",
+        "price": "9,50"
+    },
+    "A13": {
+        "name": "Rind Bowl mit Rindfleisch",
+        "price": "11,50"
+    },
+    "1": {
+        "name": "Súp Chua Ngọt - Süß-sauer-scharf Suppe",
+        "price": "2,50"
+    },
+    "2": {
+        "name": "Súp Rau chay - Gemüsesuppe mit Glasnudeln, Gemüse und asiatischen Kräutern",
+        "price": "2,50"
+    },
+    "3": {
+        "name": "Súp Gà - Hühnerfleischsuppe mit Glasnudeln und asiatischen Kräutern",
+        "price": "3,00"
+    },
+    "4": {
+        "name": "Súp Hoành Thánh - Wantansuppe mit Hühnerfl. gefüllt in Teigtaschen mit Gemüse und asiatischen Kräutern",
+        "price": "3,00"
+    },
+    "5": {
+        "name": "Súp Gà Thái Lan - Tom Kha Gai - Kokosmilch-Zitronengras Suppe mit Hühnerfleisch",
+        "price": "3,00"
+    },
+    "6": {
+        "name": "Súp Tôm Thái Lan - Tom Yam Gung - Zitronengras-Limette Suppe mit Garnelen",
+        "price": "3,00"
+    },
+    "7": {
+        "name": "Gà Xiêm Sa tế - Sate Spieße Hühnerfl. (2 St.)",
+        "price": "4,50"
+    },
+    "8": {
+        "name": "Krupuk - Kraben Chips",
+        "price": "2,00"
+    },
+    "9": {
+        "name": "Chả giò chay - Mini-Frühlingsrollen (5 St.)",
+        "price": "2,50"
+    },
+    "10": {
+        "name": "Chả giò VN - Hausgemachte Vietnam. Frühlingsrollen (2 St.) gefüllt mit gemischtem Hackfleisch, Glasnudeln, versch. Gemüse und Süß-Sauer Dipp",
+        "price": "3,00"
+    },
+    "11": {
+        "name": "Hoành Thánh chiên - geb. Wantan (5 St.) mit gemischtem Hackfleisch gefüllte Teigtaschen",
+        "price": "3,00"
+    },
+    "12": {
+        "name": "Gỏi Cuốn - Sommerrolle (2 St.) frischgerollt in Reispapier mit Salat, Reisnudeln und Koriander mit Tofu",
+        "price": "4,00"
+    },
+    "13": {
+        "name": "Sà Lát rong Biển - Seetang Salat mit Sesam",
+        "price": "4,00"
+    },
+    "14": {
+        "name": "Edamame - grüne gesalz. Nippon-Bohnen",
+        "price": "4,00"
+    },
+    "15": {
+        "name": "Đĩa Sà Lát - Bunter Salatteller mit Dressing",
+        "price": "4,00"
+    },
+    "16": {
+        "name": "Sà Lát ức Gà - Bunter Salatteller mit Putenstreifen und Dressing",
+        "price": "6,50"
+    },
+    "17": {
+        "name": "Sà Lát Xoài - Mango, Erdnüssen, Koriander und hausgemachter Limettensauce",
+        "price": "7,00",
+        "variants": {
+            "hühnerfleisch": {
+                "name": "Mit Hühnerfleisch",
+                "price": "8,00"
+            },
+            "tofu": {
+                "name": "Mit Tofu",
+                "price": "8,00"
+            }
+        }
+    },
+    "18": {
+        "name": "Sà Lát Miến - Bunter Salatteller mit Glasnudeln, Erdnüssen, Koriander und hausgemachter Limettensauce",
+        "price": "7,00",
+        "variants": {
+            "hühnerfleisch": {
+                "name": "Mit Hühnerfleisch",
+                "price": "8,50"
+            },
+            "tofu": {
+                "name": "Mit Tofu",
+                "price": "8,50"
+            }
+        }
+    },
+    "19": {
+        "name": "Sà Lát - Bunte Salat mit Hühnerfleisch, Shrimps, Erdnüssen, Koriander und hausgemachter Limettensauce",
+        "price": "8,90"
+    },
+    "20": {
+        "name": "Sốt Gừng - gebratenes buntes Gemüse mit Natursauce & Ingwerstreifen",
+        "price": "8,00"
+    },
+    "21": {
+        "name": "Sốt Ca Ri - gebratenes buntes Gemüse mit Kokosmilch & rotem Curry",
+        "price": "8,00"
+    },
+    "22": {
+        "name": "Sốt Lạc - gebratenes buntes Gemüse mit Kokosmilch und Erdnusssauce",
+        "price": "8,00"
+    },
+    "23": {
+        "name": "Sốt Xoài - gebratenes buntes Gemüse mit Kokosmilch-Mango Sauce",
+        "price": "8,00"
+    },
+    "24": {
+        "name": "Sốt Xả ớt - gebratenes buntes Gemüse mit Zitronengras und Chilisauce",
+        "price": "8,00"
+    },
+    "25": {
+        "name": "Sốt Hồi Sin - gebratenes buntes Gemüse mit Hoisin Sauce",
+        "price": "8,00"
+    },
+    "26": {
+        "name": "Cơm Rang Rau - gebratener Eierreis",
+        "price": "8,50"
+    },
+    "27": {
+        "name": "Mì xào Rau - gebratene Eiernudeln",
+        "price": "8,50"
+    },
+    "30": {
+        "name": "Cơm rang Gà - Eierreis gebraten mit Hühnerfleisch und Gemüse",
+        "price": "8,50",
+        "variants": {
+            "A": {
+                "name": "Gà chiên",
+                "description": "Knuspriger Hühnerfilet",
+                "price": "9,90"
+            },
+            "B": {
+                "name": "Dùi Gà chiên",
+                "description": "Mit knusprigem Hühnerschenkeln (ohne Knochen)",
+                "price": "10,50"
+            }
+        }
+    },
+    "31": {
+        "name": "Cơm rang Tôm con - Eierreis gebraten mit Shrimps und Gemüse",
+        "price": "9,50"
+    },
+    "32": {
+        "name": "Mì xào Gà - Eiernudeln gebraten mit Hühnerfleisch und Gemüse",
+        "price": "8,50",
+        "variants": {
+            "A": {
+                "name": "Gà chiên",
+                "description": "Mit knusprigem Hühnerfilet",
+                "price": "9,90"
+            },
+            "B": {
+                "name": "Dùi Gà chiên",
+                "description": "Mit knusprigen Hühnerschenkeln (ohne Knochen)",
+                "price": "10,50"
+            }
+        }
+    },
+    "33": {
+        "name": "Mì xào Tôm con - Eiernudeln gebraten mit Shrimps und Gemüse",
+        "price": "9,50"
+    },
+    "34": {
+        "name": "Nasi Goreng - Eierreis gebraten mit Hühnerfleisch, Shrimps, Gemüse und Curry",
+        "price": "9,90"
+    },
+    "35": {
+        "name": "Bami Goreng - Eiernudeln gebraten mit Hühnerfleisch, Shrimps, Gemüse und Curry",
+        "price": "9,90"
+    },
+    "36": {
+        "name": "Pad Thai - gebratene Reisbandnudeln mit Hühnerfleisch und Gemüse",
+        "price": "13,50"
+    },
+    "40": {
+        "name": "Gà sốt Gừng - Natursauce und Ingwerstreifen",
+        "price": "9,00"
+    },
+    "41": {
+        "name": "Gà sốt Ca Ri - Kokosmilch und rotem Curry",
+        "price": "11,50"
+    },
+    "42": {
+        "name": "Gà sốt Lạc - Kokosmilch und Erdnusssauce",
+        "price": "9,00"
+    },
+    "43": {
+        "name": "Gà sốt Xoài - Kokosmilch-Mango Sauce",
+        "price": "9,00"
+    },
+    "44": {
+        "name": "Gà sốt Xả Ớt - Zitronengras und Chilisaue",
+        "price": "9,00"
+    },
+    "45": {
+        "name": "Gà sốt Hoi Sin - Hoisin Sauce",
+        "price": "9,00"
+    },
+    "46": {
+        "name": "Gà chiên sốt chua ngọt - Knusprig Hühnchen in Süß-Sauer Sauce",
+        "price": "9,50"
+    },
+    "47": {
+        "name": "Đùi Gà chiên sốt Ca Ri - Knusprige Hühnchenschenkel (ohne Knochen) mit Kokosmilch und Rotem Curry",
+        "price": "10,00"
+    },
+    "48": {
+        "name": "Udon Nudeln - mit Hühnerfleisch oder Tofu mit Rindfleisch (+1) und Sauce nach Wahl",
+        "price": "11,90"
+    },
+    "49": {
+        "name": "Gà Xiên sốt Lạc - Hühnerfleisch Sate gebacken mit Erdnusssauce",
+        "price": "10,00"
+    },
+    "50": {
+        "name": "Bò sốt Gừng - mit Natursauce & Ingwerstreifen",
+        "price": "10,50"
+    },
+    "51": {
+        "name": "Bò sốt Ca Ri - Kokosmilch und rotem Curry",
+        "price": "12,50"
+    },
+    "52": {
+        "name": "Bò sốt Lạc - Kokosmilch und Erdnusssauce",
+        "price": "10,50"
+    },
+    "53": {
+        "name": "Bò sốt Xoài - Kokosmilch-Mango Sauce",
+        "price": "10,50"
+    },
+    "54": {
+        "name": "Bò sốt Xả Ớt - Zitronengras und Chilisaue",
+        "price": "10,50"
+    },
+    "55": {
+        "name": "Bò sốt Hoi Sin - Hoisin Sauce",
+        "price": "10,50"
+    },
+    "56": {
+        "name": "Bò xào Hành - mit Gemüsezwiebeln, Lauch und Paprika",
+        "price": "10,50"
+    },
+    "60": {
+        "name": "Vịt giòn sốt Gừng - Natursauce und Ingwerstreifen",
+        "price": "11,90"
+    },
+    "61": {
+        "name": "Vịt giòn sốt Ca Ri - Kokosmilch und rotem Curry",
+        "price": "11,90"
+    },
+    "62": {
+        "name": "Vịt giòn sốt Lạc - Kokosmilch und Erdnusssauce",
+        "price": "11,90"
+    },
+    "63": {
+        "name": "Vịt giòn sốt Xoài - Kokosmilch-Mango Sauce",
+        "price": "11,90"
+    },
+    "64": {
+        "name": "Vịt giòn sốt Xả Ớt - Zitronengras und Chilisaue",
+        "price": "11,90"
+    },
+    "65": {
+        "name": "Vịt giòn sốt Hoi Sin - Hoisin Sauce mit knuspriger Ente",
+        "price": "11,90"
+    },
+    "66": {
+        "name": "Vịt giòn sốt chua ngọt - in Süß-Saurer Sauce",
+        "price": "12,00"
+    },
+    "67": {
+        "name": "Cơm rang Vịt giòn - knusprige Ente auf Eierreis gebraten und Gemüse",
+        "price": "12,00"
+    },
+    "68": {
+        "name": "Mì xào Vịt giòn - knusprige Ente auf Eiernudeln gebraten und Gemüse",
+        "price": "12,50"
+    },
+    "70": {
+        "name": "Tôm sốt Gừng - Natursauce und Ingwerstreifen",
+        "price": "11,90"
+    },
+    "71": {
+        "name": "Tôm sốt Ca Ri - Kokosmilch und rotem Curry",
+        "price": "11,90"
+    },
+    "72": {
+        "name": "Tôm sốt Lạc - Kokosmilch und Erdnusssauce",
+        "price": "11,90"
+    },
+    "73": {
+        "name": "Tôm sốt Xoài - Kokosmilch-Mango Sauce",
+        "price": "11,90"
+    },
+    "74": {
+        "name": "Tôm sốt Xả Ớt - Zitronengras und Chilisaue",
+        "price": "11,90"
+    },
+    "75": {
+        "name": "Tôm sốt Hoi Sin - Hoisin Sauce",
+        "price": "11,90"
+    },
+    "80": {
+        "name": "Bún Bò Huế - Reisbandnudelsuppe mit Rindfleisch nach 'Hue' Art und Kräutern",
+        "price": "6,90"
+    },
+    "81": {
+        "name": "Phở Gà - vietnamesische Suppe Reisbandnudelsuppe mit Hühnerfleisch und asiatischen Kräutern",
+        "price": "6,50"
+    },
+    "82": {
+        "name": "Phở Bò - vietnamesische Suppe Reisbandnudelsuppe mit Rindfleisch und asiatischen Kräutern",
+        "price": "6,90"
+    },
+    "83": {
+        "name": "Miến Gà - Glasnudelsuppe mit Hühnerfleisch und asiatischen Kräutern",
+        "price": "6,50"
+    },
+    "84": {
+        "name": "Súp Dừa - thailändische Suppe Kokosmilch Suppe mit Nudeln, Hühnerfleisch oder Tofu und thai Basilikum",
+        "price": "6,50"
+    },
+    "85": {
+        "name": "Mì Tôm - Eiernudelsuppe mit Garnelen und asiatischen Kräutern",
+        "price": "6,90"
+    },
+    "86": {
+        "name": "Bún Nem - mit hausgemachter knuspriger vietnamesischen Frühlingsrollen oder vegetarische mini Frühlingsrollen",
+        "price": "11,50"
+    },
+    "87": {
+        "name": "Bún xào Sả Ớt - mit Hühnerfl. oder Tofu, mit Rindfleisch (+1), Zitronengras und Chili",
+        "price": "11,50",
+        "variants": {
+            "rindfleisch": {
+                "name": "Mit Hühnerfleisch",
+                "price": "13,50"
+            }
+        }
+    },
+    "88": {
+        "name": "Bún xào dầu Mè - mit Hühnerfl. oder Tofu, mit Rindfleisch (+1), Gemüsezwiebeln und Sesam",
+        "price": "11,50",
+        "variants": {
+            "rindfleisch": {
+                "name": "Mit Hühnerfleisch",
+                "price": "13,50"
+            }
+        }
+    },
+    "89": {
+        "name": "Bún xào Tôm - mit Garnelen Zitronengras und Chili",
+        "price": "13,50"
+    },
+    "90": {
+        "name": "Chuối chiên - Geb. Banane mit Honig & Sesam",
+        "price": "3,00"
+    },
+    "110": {
+        "name": "Sake - Lachs",
+        "price": "2,50"
+    },
+    "112": {
+        "name": "Maguro - Thunfisch",
+        "price": "3,00"
+    },
+    "113": {
+        "name": "Ebi - Scampi",
+        "price": "2,90"
+    },
+    "115": {
+        "name": "Unagi - Flussaal",
+        "price": "2,90"
+    },
+    "116": {
+        "name": "Tako - Oktopus",
+        "price": "2,90"
+    },
+    "118": {
+        "name": "Tobiko - Fischkaviar",
+        "price": "3,50"
+    },
+    "119": {
+        "name": "Tamago - Eierstich",
+        "price": "2,50"
+    },
+    "120": {
+        "name": "Surimi - Krebsfleischimitat",
+        "price": "2,00"
+    },
+    "130": {
+        "name": "Sake Maki - Lachs",
+        "price": "4,00"
+    },
+    "131": {
+        "name": "Tekka Maki - Thunfisch",
+        "price": "4,50"
+    },
+    "132": {
+        "name": "Avocado Maki - Avocado",
+        "price": "4,00"
+    },
+    "133": {
+        "name": "Kappa Maki - Gurke",
+        "price": "3,50"
+    },
+    "134": {
+        "name": "Oshinko Maki - eingelegter Rettich",
+        "price": "3,50"
+    },
+    "135": {
+        "name": "Unagi Maki - Flussaal",
+        "price": "4,90"
+    },
+    "136": {
+        "name": "Ebi Maki - Scampi",
+        "price": "4,90"
+    },
+    "137": {
+        "name": "Kürbis Maki - Kürbis",
+        "price": "3,50"
+    },
+    "140": {
+        "name": "California Maki - Krebs und Avocado",
+        "price": "5,00"
+    },
+    "141": {
+        "name": "Alaska Maki - Lachs und Avocado + Frischkäse",
+        "price": "5,50"
+    },
+    "142": {
+        "name": "Tobiko Maki - Krebs, Avocado, Kavia",
+        "price": "5,50"
+    },
+    "145": {
+        "name": "Mango Maki - Mango, Frischkäse & Sesam",
+        "price": "5,00"
+    },
+    "146": {
+        "name": "Salekawa Maki - gebratene Lachshaut, Gurken, Mayonnaise & Sesam",
+        "price": "5,00"
+    },
+    "147": {
+        "name": "Chicken Maki - gebackenes Hühnerfleisch, Gurken, Mayonnaise Chili & Sesam",
+        "price": "5,50"
+    },
+    "148": {
+        "name": "Duck Maki - geb. Ente, Gurken, Mayonnaise, Chili & Sesam",
+        "price": "5,50"
+    },
+    "149": {
+        "name": "Avocado Uramaki - Avocado mit Frischkäse und Sesam",
+        "price": "4,90"
+    },
+    "150": {
+        "name": "Kappa Uramaki - Gurke mit Frischkäse und Sesam",
+        "price": "4,90"
+    }
+}
